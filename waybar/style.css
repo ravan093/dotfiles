@@ -1,0 +1,49 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", sans-serif; /* */
+    font-size: 18px; /* */
+    font-weight: bold; /* */
+}
+
+/* The Main Bar Container - Full Width */
+window#waybar {
+    background: rgba(17, 17, 17, 0.9); /* */
+    border-bottom: 1px solid #333333; /* */
+    color: #ff3333; /* */
+    border-radius: 7;
+    
+}
+
+/* Modules - Now transparent to blend into the main bar */
+#workspaces,
+#clock,
+#network,
+#battery,
+#custom-power,
+#language,
+#pulseaudio {
+    background: transparent;
+    border: none;
+    padding: 2px 15px;
+}
+
+#custom-power:hover {
+    color: #ffffff;
+    text-shadow: 0 0 5px #ff3333;
+}
+
+/* Workspace styling */
+#workspaces button {
+    color: #a6adc8; /* */
+    padding: 0 10px; /* */
+    background: transparent; /* */
+}
+
+#workspaces button.active {
+    color: #ff3333; /* */
+}
+
+/* Battery Alerts */
+#battery.critical, #battery.warning {
+    background: #ff3333; /* */
+    color: #ffffff; /* */
+}

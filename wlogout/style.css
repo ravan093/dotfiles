@@ -1,0 +1,45 @@
+* {
+    background-image: none;
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    box-shadow: none;
+}
+
+window {
+    background-color: rgba(10, 10, 10, 0.95); /* Deep Black */
+}
+
+button {
+    color: #FFFFFF;
+    background-color: #111111;
+    border: 2px solid #222222;
+    border-radius: 15px;
+    margin: 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: #1a1a1a;
+    border: 2px solid #ff3333; /* Your Red Accent */
+    color: #ff3333;
+    box-shadow: 0 0 15px rgba(255, 51, 51, 0.3);
+}
+
+/* Icon Paths - Adjust if your icons are in a different folder */
+#lock {
+    background-image: image(url("./icons/lock.png"));
+}
+
+#logout {
+    background-image: image(url("./logout.png"));
+}
+
+#reboot {
+    background-image: image(url("./icons/reboot.png"));
+}
+
+#shutdown {
+    background-image: image(url("./icons/shutdown.png"));
+}

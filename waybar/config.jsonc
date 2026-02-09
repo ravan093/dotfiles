@@ -1,0 +1,63 @@
+{
+    "layer": "top",
+    "position": "top",
+    "margin-top": 8,
+    "margin-left": 8,
+    "margin-right": 8,
+    "spacing": 0, // Set this to 0 and handle gaps manually in CSS
+    
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["network", "battery", "pulseaudio", "hyprland/language", "custom/power"],
+
+    "hyprland/workspaces": {
+            "format": "{name}",
+            "on-click": "activate",
+            "all-outputs": true,
+            "sort-by-number": true
+        },
+
+    "custom/power": {
+            "format": "⏻",
+            "tooltip": false,
+            "on-click": "wlogout", // Or use "shutdown now" if you don't use a menu app
+            "interval": 86400 // Reference value, doesn't need to update
+        },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "network": {
+        "format-wifi": " ",
+        "format-disconnected": "󰖪 ",
+        "tooltip-format": "{essid}"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+        "format-icons": [" ", " ", " ", " ", " "]
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}%", // This adds the percentage next to the icon
+        "format-muted": "󰝟  Muted",
+        "format-icons": {
+            "headphone": "",
+            "default": ["󰕿", "󰖀", "󰕾"]
+        },
+        "on-click": "pavucontrol" // Optional: opens audio settings on click
+    },
+
+    "hyprland/language": {
+        "format": "󰌌 {}",
+        "format-en": "US",
+        "format-ru": "RU",
+        "format-az": "AZ"
+    },
+}
